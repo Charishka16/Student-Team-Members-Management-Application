@@ -1,0 +1,125 @@
+.home-page {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-hero {
+  position: relative;
+  text-align: center;
+  padding: 60px 20px;
+  width: 100%;
+}
+
+.home-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(ellipse, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.home-label {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: #8888aa;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.home-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  background: linear-gradient(135deg, #00d4ff, #7b2fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 8px;
+  margin-bottom: 16px;
+  animation: fadeDown 0.8s ease;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  color: #c0c0d8;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.home-desc {
+  font-size: 0.9rem;
+  color: #8888aa;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.home-card {
+  background: rgba(18, 18, 26, 0.9);
+  border: 1px solid #2a2a40;
+  border-radius: 16px;
+  padding: 32px 40px;
+  display: inline-block;
+  margin-bottom: 40px;
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+
+.home-card h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 3px;
+  color: #8888aa;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-stats {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: fadeUp 0.8s ease 0.4s both;
+}
+
+.stat-box {
+  background: rgba(18, 18, 26, 0.7);
+  border: 1px solid #2a2a40;
+  border-radius: 12px;
+  padding: 16px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-icon {
+  font-size: 1.6rem;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #8888aa;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
